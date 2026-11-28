@@ -40,7 +40,6 @@ cloud-security/  ai-agent-security/  detection-engineering/  iam/  graph-analysi
 
 **Code and data:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Rego](https://img.shields.io/badge/OPA_Rego-7D9199?style=flat&logo=openpolicyagent&logoColor=white)
 ![Cedar](https://img.shields.io/badge/Cedar-232F3E?style=flat)
 ![Neo4j](https://img.shields.io/badge/Neo4j_%2F_Cypher-4581C3?style=flat&logo=neo4j&logoColor=white)
